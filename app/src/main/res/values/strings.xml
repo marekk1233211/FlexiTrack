@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">FlexiTrack</string>
+    <string name="timer_channel_name">Timer celów</string>
+    <string name="timer_channel_description">Wyświetla aktywną sesję timera w tle</string>
+    <string name="timer_notification_running">Sesja: %1$s</string>
+    <string name="timer_notification_paused">Wstrzymano — %1$s</string>
+    <string name="timer_notification_idle">Timer nieaktywny</string>
+    <string name="timer_action_pause">Pauza</string>
+    <string name="timer_action_stop">Stop</string>
+    <string name="motivation_channel_name">Motywacja</string>
+    <string name="motivation_channel_description">Przypomnienia o celach i seriach</string>
+    <string name="motivation_daily_title">Niedokończone cele</string>
+    <string name="motivation_daily_message">Masz %1$d celów do ukończenia dziś.</string>
+    <string name="motivation_global_milestone_title">Globalna seria!</string>
+    <string name="motivation_global_milestone_message">Masz globalną serię %1$d dni — wszystkie cele ukończone!</string>
+    <string name="motivation_goal_milestone_title">Seria: %1$s</string>
+    <string name="motivation_goal_milestone_message">Masz serię %1$d dni z rzędu!</string>
+</resources>
